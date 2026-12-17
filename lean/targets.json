@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-012622-B636-NoFiniteGraphPairSeparatesFiniteAndCountableEdgeColorings",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "bdf6724de5a2485ca6ec167eb6e0a75b392a797e99b746a29a2ff7b3cc4f57c4",
+      "source": {
+        "revision": "0e9c95d1f8a4af5df1f679886c856dc666e2e2df",
+        "path": "README.md",
+        "sha256": "e802b169bdc26aa3a0d5b674abc7478d17967feab957274d2ea79367ab1388c1",
+        "authors": [
+          "Paul Erdős",
+          "András Hajnal"
+        ],
+        "locator": "Problem 5, printed page 224 (PDF page 2), final paragraph continuing onto page 225",
+        "prior_credit": "Erdős and Hajnal proposed the conjecture. Erdős reports its counterexample on the next page. Erdős and Hajnal obtained the avoiding countable coloring from a countable union of trees. Nešetřil and Rödl established the finite-color forcing conclusion."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is it true that there is no ordered pair of finite graphs $(G_1,G_2)$ satisfying both of the following conditions?\n\n1. For every integer $n\\geq 1$, there exists a graph $H$ with no copy of $G_1$ such that every $n$-coloring of its edges contains a monochromatic copy of $G_2$.\n2. Every graph $H$ with no copy of $G_1$ admits an edge coloring with $\\aleph_0$ available colors that has no monochromatic copy of $G_2$.",
+          "title": "Erdős and Hajnal’s finite-to-countable edge-coloring conjecture (Erdős Problem 596)",
+          "value": "The frozen statement preserves the conjecture’s original negative direction. A disproof exhibits a pair that separates finite and countable edge coloring."
+        },
+        "zh": {
+          "statement": "是否不存在同时满足以下两个条件的有限图有序对 $(G_1,G_2)$？\n\n1. 对每个整数 $n\\geq 1$，都存在一个不含 $G_1$ 副本的图 $H$，使得任意用 $n$ 种颜色给它的边染色都会出现单色的 $G_2$ 副本。\n2. 每个不含 $G_1$ 副本的图 $H$ 都能用 $\\aleph_0$ 种可用颜色给边染色，使其中没有单色的 $G_2$ 副本。",
+          "title": "Erdős 与 Hajnal 的有限色到可数色的边染色猜想（Erdős 第 596 题）",
+          "value": "冻结命题保留了原猜想的否定方向。否证只需给出一对图，使有限色强制条件和可数色避开条件同时成立。"
+        }
+      }
+    }
+  }
 }
